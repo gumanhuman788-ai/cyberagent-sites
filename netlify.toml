@@ -1,0 +1,17 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/drive"
+  to = "/drive-share.html"
+  status = 200
+
+[[redirects]]
+  from = "/telegram"
+  to = "/telegram-verify.html"
+  status = 200
